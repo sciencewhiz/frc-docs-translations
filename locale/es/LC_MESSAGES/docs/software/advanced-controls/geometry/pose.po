@@ -3,16 +3,46 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Luis Martinez <lamartinezr@miners.utep.edu>, 2020
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:03+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"PO-Revision-Date: 2020-06-26 02:40+0000\n"
+"Last-Translator: Luis Martinez <lamartinezr@miners.utep.edu>, 2020\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/pose.rst:2
+msgid "Translation, Rotation, and Pose"
+msgstr "Traslación, Rotación y Pose."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/pose.rst:5
+msgid "Translation"
+msgstr "Traslación"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/pose.rst:9
+msgid ""
+"You can get the distance to another ``Translation2d`` object by using the "
+"``getDistance(Translation2d other)``, which returns the distance to another "
+"Translation2d by using the Pythagorean theorem."
+msgstr ""
+"Usted puede obtener la distancia a otro objeto ``Translation2d`` al usar "
+"``getDistance(Translation2d other)``, el cual regresa la distancia a otro "
+"Transalation2d al usar el teorema de Pitágoras."
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/pose.rst:14
+msgid "Rotation"
+msgstr "Rotación"
+
+#: ../../wpilib-docs/source/docs/software/advanced-controls/geometry/pose.rst:23
+msgid "Pose"
+msgstr "Pose"

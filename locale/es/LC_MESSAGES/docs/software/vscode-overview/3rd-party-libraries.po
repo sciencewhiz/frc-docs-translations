@@ -3,16 +3,363 @@
 # This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
+# Translators:
+# Diana Ramos <dianaracasas@gmail.com>, 2020
+# Fernando Soltero <fersg806@gmail.com>, 2025
+# Pierre Cote <persini24@outlook.com>, 2025
+# Sofia Fernandez <sofiafdz.val@gmail.com>, 2025
+# Román Hernandez sosa, 2025
+# 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-28 16:01+0000\n"
-"PO-Revision-Date: 2026-10-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
+"PO-Revision-Date: 2020-08-20 04:15+0000\n"
+"Last-Translator: Román Hernandez sosa, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:2
+msgid "3rd Party Libraries"
+msgstr "Bibliotecas de 3ros"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
+msgid ""
+"Teams that are using non-:term:`PWM` motor controllers or advanced sensors "
+"will most likely need to install external vendor dependencies."
+msgstr ""
+"Los equipos que no estén utilizando los controladores de motor :term:`PWM` o"
+" sensores avanzados probablemente necesitaran instalar dependencias externas"
+" de proveedores."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
+msgid ""
+"A vendor dependency is a way for vendors to add their :term:`software "
+"library` to robot projects. This library can interface with motor "
+"controllers and other devices. This way, teams can interact with their "
+"devices via CAN and have access to more complex and in-depth features than "
+"traditional PWM control."
+msgstr ""
+"Una dependencia de proveedor es una manera de agregar :term:`software de "
+"librería` a proyectos de robots. Esta librería puede interactuar con sus "
+"dispositivos mediante el CAN y tener acceso a más complejas y detalladas "
+"características que un controlador PWM tradicional."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+msgid "Java/C++"
+msgstr "Java/C++"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:28
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:108
+msgid "**VS Code**"
+msgstr "**VS Code**"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
+msgid ""
+"The activity bar of VS Code showing the WPILib icon that opens the "
+"Dependency Manager."
+msgstr ""
+"La barra de actividad en VS Code mostrando el icono de WPILib que abre el "
+"administrador de dependencias."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
+msgid ""
+"All vendordep operations can be controlled by the Dependency Manager.  Click"
+" the WPILib logo in the activity bar as shown above to access the interface."
+msgstr ""
+"Todas las operaciones de proveedores pueden ser controladas por el "
+"administrador de dependencias. Haga clic en el icono de WPILib en la barra "
+"de actividad como se muestra arriba para acceder a la interfaz."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
+msgid ""
+"The interface of the Dependency Manager with the installed vendordeps at the"
+" top and a list of available vendordeps below it."
+msgstr ""
+"La interfaz del administrador de dependencias con las dependencias de "
+"proveedores arriba y una lista de las dependencias de proveedores "
+"disponibles abajo de esta."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
+msgid ""
+"Select the desired libraries to add to the project by clicking the "
+":guilabel:`Install` button next to each. The JSON file will be copied to the"
+" ``vendordeps`` folder in the project, adding the library as a dependency to"
+" the project."
+msgstr ""
+"Seleccione las librerías deseadas para añadirlas al proyecto  haciendo clic "
+"en el botón :guilabel:`Install`. El archivo JSON será copiado a la carpeta "
+"``vendordeps``  en el proyecto, agregando las librerías como dependencias al"
+" proyecto."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
+msgid ""
+"When an update is available for an installed vendordep you will see the "
+":guilabel:`To Latest` button become available.  To update you can either "
+"press that or the :guilabel:`Update All` to move all vendordeps to the "
+"latest version."
+msgstr ""
+"Cuando una actualización este disponible para una dependencia de proveedor "
+"usted vera que el botón :guilabel:`To Latest` se hará disponible. Para "
+"actualizar usted puede presionar ese botón o :guilabel:`Update All`  para "
+"mover todas las dependencias de proveedor a su ultima versión."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
+msgid ""
+"The button with the trash icon will uninstall the vendordep.  The dropdown "
+"shows what version is currently installed but you can change that to a "
+"different version to :guilabel:`update` or :guilabel:`downgrade` to the "
+"specified version."
+msgstr ""
+"El botón con el icono de basura desinstalara las dependencias de proveedor. "
+"El menú desplegable muestra en que versión esta instalada pero usted puede "
+"cambiar esa a otra versión a :guilabel:`update` o :guilabel:`downgrade` a la"
+" versión especifica."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
+msgid ""
+"The Dependency Manager will automatically build your program when it loses "
+"focus.  This allows you to use the changed dependencies."
+msgstr ""
+"El administrador de dependencias automáticamente construirá su programa "
+"cuando pierde el enfoque. Esto te permito usar las dependencias modificadas."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
+msgid ":doc:`/docs/software/python/pyproject_toml`"
+msgstr ":doc:`/docs/software/python/pyproject_toml`"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
+msgid "Optional WPILib components:"
+msgstr "Componentes opcionales de WPILib:"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+msgid "requires"
+msgstr "requiere"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+msgid "Apriltag"
+msgstr "Apriltag"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+msgid "apriltag"
+msgstr "apriltag"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+msgid "robotpy-apriltag"
+msgstr "robotpy-apriltag"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+msgid "commands2"
+msgstr "commands2"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+msgid "robotpy-commands-v2"
+msgstr "robotpy-commands-v2"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
+msgid "robotpy-cscore"
+msgstr "robotpy-cscore"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+msgid "romi"
+msgstr "romi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+msgid "robotpy-romi"
+msgstr "robotpy-romi"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+msgid "XRP"
+msgstr "XRP"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+msgid "xrp"
+msgstr "xrp"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+msgid "robotpy-xrp"
+msgstr "robotpy-xrp"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
+msgid ""
+"Optional vendor-specific components (not all are available at the beginning "
+"of the season):"
+msgstr ""
+"Componente opcional de proveedor especifico (no todos están disponibles al "
+"inicio de la temporada):"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+msgid "Origin"
+msgstr "Origen"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+msgid "ChoreoLib"
+msgstr "ChoreoLib"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+msgid "Vendor"
+msgstr "Proveedor"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+msgid "sleipnirgroup-choreolib"
+msgstr "sleipnirgroup-choreolib"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+msgid "CTRE Phoenix 6"
+msgstr "CTRE Phoenix 6"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+msgid "phoenix6"
+msgstr "phoenix6"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+msgid "CTRE Phoenix 5"
+msgstr "CTRE Phoenix 5"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+msgid "Community"
+msgstr "Comunidad"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+msgid "robotpy-ctre"
+msgstr "robotpy-ctre"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+msgid "PathPlannerLib"
+msgstr "PathPlannerLib"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+msgid "robotpy-pathplannerlib"
+msgstr "robotpy-pathplannerlib"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+msgid "PhotonVision"
+msgstr "PhotonVision"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+msgid "photonlibpy"
+msgstr "photonlibpy"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+msgid "robotpy-playingwithfusion"
+msgstr "robotpy-playingwithfusion"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+msgid "REVLib"
+msgstr "REVLib"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+msgid "robotpy-rev"
+msgstr "robotpy-rev"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+msgid "robotpy-navx"
+msgstr "robotpy-navx"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+msgid "URCL"
+msgstr "URCL"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+msgid "robotpy-urcl"
+msgstr "robotpy-urcl"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+msgid "Java/C++ (Legacy)"
+msgstr "Java/C++ (Legacy)"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
+msgid ""
+"To add a vendor library that has been installed by an offline installer, "
+"press :kbd:`Ctrl+Shift+P` and type WPILib or click on the WPILib icon in the"
+" top right to open the WPILib Command Palette and begin typing "
+":guilabel:`Manage Vendor Libraries`, then select it from the menu. Select "
+"the option to :guilabel:`Install new libraries (offline)`."
+msgstr ""
+"Para añadir una librería vendor que se ha instalado por un instalador fuera "
+"de línea, presione :kbd:`Ctrl+Shift+P` y escriba WPILib o haga clic en el "
+"icono de WPILib en la esquina superior derecha para abrir la Paleta de "
+"Comandos de WPILib y empiece a escribir :guilabel:`Manage Vendor Libraries`,"
+" después selecciónelo en el menú. Seleccione la opción de :guilabel:`Install"
+" new libraries (offline)`."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
+msgid ""
+"Select the desired libraries to add to the project by checking the box next "
+"to each, then click :guilabel:`OK`. The JSON file will be copied to the "
+"``vendordeps`` folder in the project, adding the library as a dependency to "
+"the project."
+msgstr ""
+"Seleccione las bibliotecas deseadas para agregarlas al proyecto marcando la "
+"casilla situada junto a cada una y, a continuación, haga clic en "
+":guilabel:`OK`. El archivo JSON se copiará en la carpeta ``vendordeps`` del "
+"proyecto, agregando la biblioteca como una dependencia al proyecto."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
+msgid "**Checking for Updates (Offline)**"
+msgstr "**Checar para actualizaciones (Offline)**"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
+msgid "**Checking for Updates (Online)**"
+msgstr "**Checar para actualizaciones (Online)**"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:128
+msgid ""
+"Part of the JSON file that vendors may optionally populate is an online "
+"update location. If a library has an appropriate location specified, running"
+" :guilabel:`Check for updates (online)` will check if a newer version of the"
+" library is available from the remote location."
+msgstr ""
+"Parte del archivo JSON que los proveedores pueden completar opcionalmente es"
+" una ubicación de actualización en línea. Si una biblioteca tiene una "
+"ubicación especificada, ejecutar :guilabel:`Check for updates (online)` "
+"comprobará si hay una versión más nueva de la biblioteca disponible desde la"
+" ubicación remota."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
+msgid "**Removing a Library Dependency**"
+msgstr "**Remover una dependencia de librería**"
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
+msgid ""
+"To remove a library dependency from a project, select :guilabel:`Manage "
+"Current Libraries` from the :guilabel:`Manage Vendor Libraries` menu, check "
+"the box for any libraries to uninstall and click :guilabel:`OK`. These "
+"libraries will be removed as dependencies from the project."
+msgstr ""
+"Para eliminar una dependencia de biblioteca de un proyecto, seleccione "
+":guilabel:`Manage Current Libraries` del menú :guilabel:`Manage Vendor "
+"Libraries`, marque la casilla de las biblotecas que desee eliminar y haga "
+"clic en :guilabel:`OK`. Estas bibliotecas serán eliminadas como dependencias"
+" del proyecto."
+
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
+msgid ""
+"Adding a vendor library dependency from the vendor URL can also be done "
+"through the command-line via a gradle task. Open a command-line instance at "
+"the project root, and enter ``gradlew vendordep --url=<url>`` where "
+"``<url>`` is the vendor JSON URL. This will add the vendor library "
+"dependency JSON file to the ``vendordeps`` folder of the project. Vendor "
+"libraries can be updated the same way."
+msgstr ""
+"También se puede agregar una dependencia de biblioteca de proveedor desde la"
+" URL del proveedor a través de la línea de comandos a través de una tarea "
+"gradle. Abra una instancia de la línea de comandos en la raíz del proyecto e"
+" ingrese ``gradlew vendordep--url=<url>`` donde``<url>`` es la URL JSON del "
+"proveedor. Esto agregará el archivo JSON de dependencia de la biblioteca del"
+" proveedor a la carpeta ``vendordeps``  del proyecto. Las bibliotecas de "
+"proveedores se pueden actualizar de la misma manera."
