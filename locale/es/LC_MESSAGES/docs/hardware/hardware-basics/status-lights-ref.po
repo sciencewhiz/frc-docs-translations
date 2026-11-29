@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -8,7 +8,6 @@
 # Ranferi Lozano <ranferilozano@hotmail.com>, 2020
 # Pierre Cote <persini24@outlook.com>, 2020
 # Diana Ramos <dianaracasas@gmail.com>, 2020
-# Angel Michel, 2021
 # Luis_Hernández, 2021
 # Javier Torres Castañeda, 2021
 # Óscar Ariel Gutiérrez, 2022
@@ -19,9 +18,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2026\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-16 04:54+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
 "PO-Revision-Date: 2020-04-25 01:59+0000\n"
 "Last-Translator: Alan Chavez, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -31,11 +30,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:4
 msgid "Status Light Quick Reference"
 msgstr "Referencia rápida del estado de la luz"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:6
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:6
 msgid ""
 "Many of the components of the FRC\\ |reg| Control System have indicator "
 "lights that can be used to quickly diagnose problems with your robot. This "
@@ -49,145 +48,133 @@ msgstr ""
 "describe el significado de los indicadores. Fotos e información de "
 "Innovation FIRST y Cross the Road Electronics."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:11
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:11
 msgid "Robot Signal Light (RSL)"
 msgstr "Luz de señal de robot (RSL)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:13
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:13
 msgid "Robot Signal Light with wiring."
 msgstr "Luz de Señalización para Robots con cableado."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
 msgid "Solid ON"
 msgstr "Encendido fijo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:18
 msgid "Robot On and Disabled"
 msgstr "Robot encendido y deshabilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:472
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:472
 msgid "Blinking"
 msgstr "Parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:20
 msgid "Robot On and Enabled"
 msgstr "Robot encendido y habilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:82
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:92
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:182
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:363
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:412
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:575
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:581
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:594
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:82
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:92
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:182
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:363
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:412
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
 msgid "Off"
 msgstr "Apagado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:22
 msgid "Robot Off, roboRIO not powered or RSL not wired properly"
 msgstr "Robot apagado, roboRIO no encendido o RSL no cableado correctamente"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:26
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:26
 msgid "roboRIO"
 msgstr "roboRIO"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:28
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:28
 msgid "roboRIO status lights highlighted."
 msgstr " Luces de estado de roboRIO resaltadas."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
 msgid "**Power**"
 msgstr "**Power**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:63
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:63
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
 msgid "Green"
 msgstr "Verde"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:33
 msgid "Power is good"
 msgstr "La energía está bien"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
 msgid "Amber"
 msgstr "Ámbar"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:35
 msgid "Brownout protection tripped, outputs disabled"
 msgstr "Protección contra apagones activada, salidas desactivadas"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:65
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:65
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
 msgid "Red"
 msgstr "Rojo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:37
 msgid "Power fault, check user rails for short circuit"
 msgstr ""
 "Fallo de energía, revise los rieles del usuario para ver si hay "
 "cortocircuitos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
 msgid "**Status**"
 msgstr "**Status**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:39
 msgid "On while the controller is booting, then should turn off"
 msgstr ""
 "Encendido mientras el controlador se está iniciando, luego debería apagarse"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
 msgid "2 blinks"
 msgstr "2 parpadeos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:41
 msgid "Software error, reimage roboRIO"
 msgstr "Error de software, reimagen de roboRIO"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
 msgid "3 blinks"
 msgstr "3 parpadeos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:43
 msgid "Safe Mode, restart roboRIO, reimage if not resolved"
 msgstr ""
 "Modo seguro, reinicie roboRIO, vuelva a crear una imagen si no se resuelve"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
 msgid "4 blinks"
 msgstr "4 parpadeos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:45
 msgid ""
 "Software crashed twice without rebooting, reboot roboRIO, reimage if not "
 "resolved"
@@ -195,168 +182,166 @@ msgstr ""
 "El software se bloqueó dos veces sin reiniciar, reinicie roboRIO, vuelva a "
 "crear una imagen si no se resuelve"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
 msgid "Constant flash or stays solid on"
 msgstr "Parpadeo constante o fijo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:47
 msgid "Unrecoverable error"
 msgstr "Error irrecuperable"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
 msgid "**Radio**"
 msgstr "**Radio**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:49
 msgid "Not currently implemented"
 msgstr "No implementado actualmente"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
 msgid "**Comm**"
 msgstr "**Comm**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:51
 msgid "No Communication"
 msgstr "Sin comunicacion"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:53
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:184
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:53
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:184
 msgid "Red Solid"
 msgstr "Rojo sólido"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:53
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:53
 msgid "Communication with DS, but no user code running"
 msgstr "Comunicación con DS, pero sin código de usuario en ejecución"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:55
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:186
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:55
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:186
 msgid "Red Blinking"
 msgstr "Parpadeando rojo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:55
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:55
 msgid "E-stop triggered"
 msgstr "Paro de emergencia activado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:57
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:159
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:264
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:287
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:298
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:57
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:159
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:264
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:287
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:298
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:531
 msgid "Green Solid"
 msgstr "Verde sólido"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:57
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:57
 msgid "Good communications with DS"
 msgstr "Buena comunicación con DS "
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
 msgid "**Mode**"
 msgstr "**Mode**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:59
 msgid "Outputs disabled (robot in Disabled, brown-out, etc.)"
 msgstr "Salidas deshabilitadas (robot deshabilitado, apagón, etc.)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:61
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:575
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:61
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "Orange"
 msgstr "Naranja"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:61
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:61
 msgid "Autonomous Enabled"
 msgstr "Autónomo Habilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:63
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:63
 msgid "Teleop Enabled"
 msgstr "Teleoperado Habilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:65
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:65
 msgid "Test Enabled"
 msgstr "Test Habilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:67
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:67
 msgid "**RSL**"
 msgstr "**RSL**"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:67
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:67
 msgid "`See above <#robot-signal-light-rsl>`_"
 msgstr "`Ver arriba <#robot-signal-light-rsl>` _"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
 msgid "Power"
 msgstr "Energía"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:80
 msgid "On or Powering up"
 msgstr "Encendido o encendiendo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:84
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:94
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
 msgid "Solid Green"
 msgstr "Verde"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:106
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:106
 msgid "Power Distribution Panel"
 msgstr "Panel de distribución de energía"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:108
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:108
 msgid "The location of the \"STAT\" and \"COMM\" lights on the PDP."
 msgstr "La ubicación de las luces \"STAT\" y \"COMM\" en el PDP."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:113
 msgid "PDP Status/Comm LEDs"
 msgstr "Estatus PDP/Comm LEDs"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:228
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:228
 msgid "LED"
 msgstr "LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
 msgid "Strobe"
 msgstr "Estroboscópico"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:116
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
 msgid "Slow"
 msgstr "Lento"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
 msgid "No Fault - Robot Enabled"
 msgstr "Sin fallas: robot habilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:118
 msgid "No Fault - Robot Disabled"
 msgstr "Sin fallas: robot deshabilitado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
 msgid "NA"
 msgstr "NA"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:120
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:214
 msgid "Sticky Fault"
 msgstr "Falla pegajosa"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:122
 msgid "No CAN Comm"
 msgstr "Sin comunicación CAN"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:125
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:125
 msgid ""
 "If a PDP LED is showing more than one color, see the PDP LED special states "
 "table below. For more information on resolving PDP faults see the PDP User "
@@ -366,179 +351,179 @@ msgstr ""
 "especiales de LED del PDP a continuación. Para obtener más información sobre"
 " la resolución de fallas del PDP, consulte el Manual de usuario del PDP."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:130
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:130
 msgid "PDP Special States"
 msgstr "Estados especiales del PDP"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:133
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:133
 msgid "LED Colors"
 msgstr "Colores LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:133
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:133
 msgid "Problem"
 msgstr "Problema"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:230
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:230
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
 msgid "Red/Orange"
 msgstr "Rojo/Naranja"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:230
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:398
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:135
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:230
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:398
 msgid "Damaged Hardware"
 msgstr "Hardware dañado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:232
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:232
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
 msgid "Green/Orange"
 msgstr "Verde/Naranja"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:232
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:137
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:232
 msgid "In Bootloader"
 msgstr "En el cargador de arranque"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:234
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:234
 msgid "No LED"
 msgstr "Sin LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:139
 msgid "No Power/ Incorrect Polarity"
 msgstr "Sin energía / Polaridad incorrecta"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:143
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:143
 msgid "Power Distribution Hub"
 msgstr "Power Distribution Hub"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:145
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:145
 msgid ""
 "REV Power Distribution Hub with Status LED, and Channel LEDs Highlighted"
 msgstr ""
 "Centro de distribución de energía REV con LED de estado y LEDs de canal "
 "resaltados"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:149
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:254
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:149
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:254
 msgid "These led patterns only apply to firmware version 21.1.7 and later"
 msgstr ""
 "Esos patrones de led solo aplican a la versión de firmware 21.1.7 y "
 "superiores"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:152
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:152
 msgid "PDH Status LED"
 msgstr "LED del estado de PDH"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:285
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:296
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:522
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:592
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:285
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:296
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:522
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
 msgid "LED Color"
 msgstr "Color de LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:285
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:296
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:437
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:522
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:155
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:180
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:260
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:285
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:296
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:437
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:522
 msgid "Status"
 msgstr "Estado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:527
 msgid "Blue Solid"
 msgstr "Azul sólido"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:157
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:262
 msgid "Device on but no communication established"
 msgstr "Dispositivo encendido pero comunicación no establecida"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:159
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:159
 msgid "Main Communication with roboRIO established"
 msgstr "Comunicacion Principal con roboRIO establecida"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:524
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:524
 msgid "Magenta Blinking"
 msgstr "Magenta Parpadeando "
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:161
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:266
 msgid "Keep Alive Timeout"
 msgstr "Mantener con vida el tiempo de espera"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
 msgid "Orange/Blue Blinking"
 msgstr "Naranja/Azul parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:165
 msgid "Low Battery"
 msgstr "Bateria baja"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:535
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:535
 msgid "Orange/Yellow Blinking"
 msgstr "Naranja/Amarillo parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:167
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:272
 msgid "CAN Fault"
 msgstr "falla en CAN"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:533
 msgid "Orange/Cyan Blinking"
 msgstr "Naranja/Cian parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:169
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:270
 msgid "Hardware Fault"
 msgstr "falla del Hardware"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
 msgid "Orange/Red Blinking"
 msgstr "Naranja/Rojo parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:171
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:274
 msgid "Fail Safe"
 msgstr "A prueba de fallos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:537
 msgid "Orange/Magenta Blinking"
 msgstr "Naranja/Magenta parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:173
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:276
 msgid "Device Over Current"
 msgstr "Dispositivo sobre corriente"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:182
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:182
 msgid "Channel has voltage and is operating as expected"
 msgstr "El canal tiene voltaje y está operando como se esperaba"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:190
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:190
 msgid "Voltage Regulator Module"
 msgstr "Módulo regulador de voltaje"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:196
 msgid ""
 "The status LEDs on the VRM indicate the state of the two power supplies. If "
 "the supply is functioning properly the LED should be lit bright green. If "
@@ -550,33 +535,33 @@ msgstr ""
 "iluminarse en verde brillante. Si el LED no está encendido o está apagado, "
 "la salida puede estar en cortocircuito o consumir demasiada corriente."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:199
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:199
 msgid "Pneumatics Control Module (PCM)"
 msgstr "Módulo de control neumático (PCM)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:206
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:206
 msgid "PCM Status LED"
 msgstr "PCM Estado del LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:209
 msgid "Long"
 msgstr "Largo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:211
 msgid "No Fault Robot Enabled"
 msgstr "No se ha activado ningún fallo en el robot"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
 msgid "No CAN Comm or Solenoid Fault (Blinks Solenoid Index)"
 msgstr ""
 "No hay comunicación con el CAN o hay fallo del solenoide (parpadea índice de"
 " solenoides)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:216
 msgid "Compressor Fault"
 msgstr "Fallo del Compresor"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:220
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:220
 msgid ""
 "If a PCM LED is showing more than one color, see the PCM LED special states "
 "table below. For more information on resolving PCM faults see the PCM User "
@@ -587,7 +572,7 @@ msgstr ""
 "información sobre cómo resolver errores del PCM, consulte el manual de "
 "usuario del PCM."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:222
 msgid ""
 "Note that the No CAN Comm fault will not occur only if the device cannot "
 "communicate with any other device, if the PCM and PDP can communicate with "
@@ -597,23 +582,23 @@ msgstr ""
 "sí el dispositivo no puede comunicarse con cualquier otro dispositivo, si el"
 " PCM y la PDP pueden comunicarse entre sí, pero no con la roboRIO."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:225
 msgid "PCM LED Special States Table"
 msgstr "Tabla de estados especiales LED del PCM"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:228
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:228
 msgid "Problems"
 msgstr "Problemas"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:234
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:234
 msgid "No Power/Incorrect Polarity"
 msgstr "No hay energía / Polaridad incorrecta"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:238
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:238
 msgid "PCM Comp LED"
 msgstr "PCM LED del compresor"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:240
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:240
 msgid ""
 "This is the Compressor LED. This LED is green when the compressor output is "
 "active (compressor is currently on) and off when the compressor output is "
@@ -623,11 +608,11 @@ msgstr ""
 "compresor está activa (actualmente el compresor se encuentra encendido) y se"
 " apaga cuando la salida del compresor no está activa."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:243
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:243
 msgid "PCM Solenoid Channel LEDs"
 msgstr "LEDs del canal de solenoide PCM"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:245
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:245
 msgid ""
 "These LEDs are lit red if the Solenoid channel is enabled and not lit if it "
 "is disabled."
@@ -635,163 +620,163 @@ msgstr ""
 "Estos LEDs se encienden en rojo si el canal del solenoide está activado y no"
 " se encienden si está desactivado."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "LEDs"
 msgstr "LEDs"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:317
 msgid "Colors"
 msgstr "Colores"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
 msgid "Both"
 msgstr "Ambos"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:350
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:350
 msgid "Blinking Green"
 msgstr "Parpadeando verde"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:319
 msgid "Forward throttle is applied. Blink rate is proportional to Duty Cycle."
 msgstr ""
 "Se aplica el acelerador de avance. La tasa de parpadeo es proporcional al "
 "ciclo de trabajo."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:352
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:352
 msgid "Blinking Red"
 msgstr "Parpadeando rojo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:322
 msgid "Reverse throttle is applied. Blink rate is proportional to Duty Cycle."
 msgstr ""
 "Se aplica el acelerador en reversa. La tasa de parpadeo es proporcional al "
 "ciclo de trabajo. "
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:325
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:325
 msgid "None"
 msgstr "Ninguno"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:333
 msgid "LEDs Alternate"
 msgstr "LEDs alternando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
 msgid "Off/Orange"
 msgstr "Apagado/Naranja"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:327
 msgid "CAN bus detected, robot disabled"
 msgstr "Bus CAN detectado, robot desactivado "
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
 msgid "Off/Slow Red"
 msgstr "Apagado/Rojo lento "
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:329
 msgid "CAN bus/PWM is not detected"
 msgstr "Bus CAN/PWM no es detectado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
 msgid "Off/Fast Red"
 msgstr "Apagado/Rojo rápido"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:331
 msgid "Fault Detected"
 msgstr "Falla detectada"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
 msgid "LEDs Strobe towards (M-)"
 msgstr "LEDs estroboscopio hacia (M-)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
 msgid "Off/Red"
 msgstr "Apagado/Rojo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:335
 msgid "Forward Limit Switch or Forward Soft Limit"
 msgstr "Interruptor de límite de avance o límite suave de avance"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
 msgid "LEDs Strobe towards (M+)"
 msgstr "LEDs estroboscopio hacia (M+)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:337
 msgid "Reverse Limit Switch or Reverse Soft Limit"
 msgstr "Interruptor de límite inverso o límite suave inverso"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
 msgid "LED1 Only (closest to M+/V+)"
 msgstr "Solo LED1 (el más cercano a M+/V+)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:339
 msgid "In Boot-loader"
 msgstr "In Boot-loader"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:346
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:346
 msgid "Status LEDs Blink Code"
 msgstr "Status LEDs Blink Code"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:348
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:348
 msgid "Flashing Red/Green"
 msgstr "Rojo/Verde intermitente"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:348
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:348
 msgid "Calibration Mode"
 msgstr "Modo de calibración"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:350
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:350
 msgid "Successful Calibration"
 msgstr "Calibración exitosa"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:352
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:352
 msgid "Failed Calibration"
 msgstr "Calibración fallida"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:359
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:408
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:359
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:408
 msgid "B/C CAL Button Color"
 msgstr "B/C CAL Color del botón"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:361
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:410
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:361
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:410
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
 msgid "Solid Red"
 msgstr "Rojo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:361
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:410
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:361
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:410
 msgid "Brake Mode"
 msgstr "Modo Brake"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:363
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:412
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:363
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:412
 msgid "Coast Mode"
 msgstr "Modo Coast"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:376
 msgid "LED State"
 msgstr "Estado del LED"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:416
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:416
 msgid "SPARK-MAX Motor Controller"
 msgstr "Controlador de Motor SPARK-MAX"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:422
 msgid "REV Robotics SPARK"
 msgstr "REV Robotics SPARK"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:428
 msgid "Victor-SP Motor Controller"
 msgstr "Controlador de Motor Victor-SP"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:434
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:434
 msgid ""
 "Brake/Coast/Cal Button/LED - Red if the controller is in brake mode, off if "
 "the controller is in coast mode"
@@ -799,32 +784,32 @@ msgstr ""
 "Brake/Coast/Cal Button/LED – Rojo sí el controlador está en modo brake, "
 "apagado sí el controlador está en modo coast."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "Solid"
 msgstr "Sólido"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:440
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:462
 msgid "Full forward output"
 msgstr "Salida hacia adelante completa"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:442
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:446
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:464
 msgid "Proportional to forward output voltage"
 msgstr "Hacia adelante proporcional al voltaje de salida"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:444
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:466
 msgid "Full reverse output"
 msgstr "Salida en reversa completa"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:448
 msgid ""
 "FRC robot disabled, PWM signal lost, or signal in deadband range (+/- 4% "
 "output)"
@@ -832,13 +817,13 @@ msgstr ""
 "Estado desactivado, señal PWM perdida, robot FRC desactivado, o señal en "
 "rango muerto (+/- 4% de salida)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
 msgid "Red/Green"
 msgstr "Rojo/Verde"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:451
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
 msgid ""
 "Ready for calibration. Several green flashes indicates successful "
 "calibration, and red several times indicates unsuccessful calibration."
@@ -846,19 +831,19 @@ msgstr ""
 "Listo para la calibración. Varios parpadeos verdes indican una calibración "
 "exitosa, y rojo varias veces indica una calibración fallida."
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:456
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:456
 msgid "Talon Motor Controller"
 msgstr "Controlador de Motor Talon"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:468
 msgid "Proportional to reverse output voltage"
 msgstr "En reversa proporcional al voltaje de salida"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:470
 msgid "No CAN devices are connected"
 msgstr "No hay dispositivos CAN conectados"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:472
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:472
 msgid ""
 "Disabled state, PWM signal lost, FRC robot disabled, or signal in deadband "
 "range (+/- 4% output)"
@@ -866,171 +851,54 @@ msgstr ""
 "Estado desactivado, señal PWM perdida, robot FRC desactivado, o señal en "
 "rango muerto (+/- 4% de salida)"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:475
 msgid "No input power to Talon"
 msgstr "No hay energía de entrada al Talon"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:477
 msgid "Flashing"
 msgstr "Parpadeando"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:482
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:482
 msgid "Venom Motor Controller"
 msgstr "Controlador de motor de veneno"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:488
 msgid "REV Robotics Servo Power Module"
 msgstr "REV Robotics Módulo de Energía de Servo"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:495
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:495
 msgid "Status LEDs"
 msgstr "Status LEDs"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
 msgid "State"
 msgstr "Estado"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:500
 msgid "Pattern"
 msgstr "Patrón"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
 msgid "No Signal"
 msgstr "No hay señal"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:502
 msgid "Blinking Amber"
 msgstr "Ámbar parpadeante"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:504
 msgid "Left/Reverse Signal"
 msgstr "Señal de Izquierda/Reversa"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
 msgid "Center/Neutral Signal"
 msgstr "Señal Central/Neutral"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:506
 msgid "Solid Amber"
 msgstr "Ámbar"
 
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
+#: ../../wpilib-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:508
 msgid "Right/Forward Signal"
 msgstr "Señal de Derecha/Adelante"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:541
-msgid "Spike relay configured as a motor, light, or solenoid switch"
-msgstr "Revelador Spike configurado como motor, luz o interruptor solenoide."
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:571
-msgid "**Inputs**"
-msgstr "**Inputs**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:571
-msgid "**Outputs**"
-msgstr "**Outputs**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:571
-msgid "**Indicator**"
-msgstr "**Indicator**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:548
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:571
-msgid "**Motor Function**"
-msgstr "**Motor Function**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:573
-msgid "**Forward (White)**"
-msgstr "**Forward (White)**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:573
-msgid "**Reverse (Red)**"
-msgstr "**Reverse (Red)**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:573
-msgid "**M+**"
-msgstr "**M+**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:550
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:573
-msgid "**M-**"
-msgstr "**M-**"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:575
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
-msgid "GND"
-msgstr "GND"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:552
-msgid "Off/Brake Condition (default)"
-msgstr "Condición de apagado/frenado (por defecto)"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:581
-msgid "On"
-msgstr "Encendido"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:581
-msgid "+12v"
-msgstr "+12v"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:554
-msgid "Motor rotates in one direction"
-msgstr "El motor gira en una dirección"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:556
-msgid "Motor rotates in opposite direction"
-msgstr "El motor gira en dirección opuesta"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:558
-msgid "Off/Brake Condition"
-msgstr "Condición de apagado/frenado"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:561
-msgid ""
-"'Brake Condition' refers to the dynamic stopping of the motor due to the "
-"shorting of the motor inputs. This condition is not optional when going to "
-"an off state."
-msgstr ""
-"“Condición de frenado” Se refiere a la parada dinámica del motor debido al "
-"cortocircuito de las entradas del motor. Esta condición no es opcional "
-"cuando se va a un estado desactivado."
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:564
-msgid "Spike relay configured as for one or two solenoids"
-msgstr "Relevador Spike configurado para uno o dos solenoides."
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:575
-msgid "Both Solenoids Off (default)"
-msgstr "Ambos solenoides apagados (por defecto)"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:577
-msgid "Solenoid connected to M+ is ON"
-msgstr "El solenoide conectado a M+ está encendido"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:579
-msgid "Solenoid connected to M- is ON"
-msgstr "El solenoide conectado a M- está encendido"
-
-#: ../../frc-docs/source/docs/hardware/hardware-basics/status-lights-ref.rst:581
-msgid "Both Solenoids ON"
-msgstr "Ambos solenoides encendidos"

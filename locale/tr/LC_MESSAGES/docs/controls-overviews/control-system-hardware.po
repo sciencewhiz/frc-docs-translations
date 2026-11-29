@@ -1,23 +1,22 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2025, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
+# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2020
 # Müfit ALKAYA <mufit.alkaya@tfo.k12.tr>, 2020
 # Tuna Özer, 2022
 # Mayra Şengel, 2022
-# Demet Tumkaya <dtumkaya19@ku.edu.tr>, 2024
-# Çağan Uslu, 2024
 # Hasan Bilgin <hasanbilgin@fikretyukselfoundation.org>, 2024
 # Deniz Şentürk, 2025
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2025\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-18 04:06+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Deniz Şentürk, 2025\n"
 "Language-Team: Turkish (Turkey) (https://app.transifex.com/wpilib/teams/109324/tr_TR/)\n"
@@ -27,11 +26,11 @@ msgstr ""
 "Language: tr_TR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:4
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:4
 msgid "Hardware Component Overview"
 msgstr "Donanım Bileşenine Genel Bakış"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:6
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:6
 msgid ""
 "The goal of this document is to provide a brief overview of the hardware "
 "components that make up the FRC\\ |reg| Control System. Each component will "
@@ -43,7 +42,7 @@ msgstr ""
 "bileşenin işlevine dair kısa bir açıklama ve bileşene dair ek belgelere "
 "yönlendirmede bulunan birer bağlantı bulunacaktır.."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:8
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:8
 msgid ""
 "For wiring instructions/diagrams, please see the :doc:`Wiring the FRC "
 "Control System </docs/zero-to-robot/step-1/intro-to-frc-robot-wiring>` "
@@ -52,15 +51,15 @@ msgstr ""
 "Kablolama talimatları/şemaları için bkz. :doc:`Wiring the FRC Control System"
 " </docs/zero-to-robot/step-1/intro-to-frc-robot-wiring>` belgesi."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:11
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:11
 msgid "Overview of Control System"
 msgstr "Kontrol Sistemine Genel Bakış"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "Basic"
 msgstr "Temel"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:17
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:17
 msgid ""
 "Layout of the core components of the control system and introductory "
 "information for them."
@@ -68,19 +67,19 @@ msgstr ""
 "Kontrol sistemindeki ana bileşenlerinin yerleşim düzeni ve bu bileşenlere "
 "dair tanıtıcı bilgiler."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:21
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:30
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:39
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:21
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:30
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:39
 msgid "Diagram courtesy of FRC\\ |reg| Team 3161 and Stefen Acepcion."
 msgstr ""
 "Kontrol sistemi şeması, FRC\\ |reg| Takım 3161 ve Stefen Acepcion tarafından"
 " sağlanmıştır."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "REV"
 msgstr "REV"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:26
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:26
 msgid ""
 "Layout of all popular components of the control system including REV Control"
 " System Components"
@@ -88,11 +87,11 @@ msgstr ""
 "REV Kontrol Sistemi Bileşenleri dahil olmak üzere kontrol sisteminin yaygın "
 "tüm bileşenlerinin yerleşim düzeni"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "CTRE"
 msgstr "CTRE"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:35
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:35
 msgid ""
 "Layout of all popular components of the control system including CTRE "
 "Control System Components"
@@ -100,60 +99,17 @@ msgstr ""
 "CTRE Kontrol Sistemi Bileşenleri dahil olmak üzere kontrol sistemindeki "
 "yaygın bileşenlerinin yerleşim düzeni"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:42
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:44
-msgid "NI roboRIO"
-msgstr "NI roboRIO"
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:48
-msgid ""
-"The :ref:`NI-roboRIO <docs/software/roborio-info/roborio-"
-"introduction:roboRIO Introduction>` is the main robot controller used for "
-"FRC. The roboRIO serves as the \"brain\" for the robot running team-"
-"generated code that commands all of the other hardware."
-msgstr ""
-":ref:`NI-roboRIO <docs/software/roborio-info/roborio-introduction:roboRIO "
-"Introduction>` , FRC için kullanılan ana robot denetleyicisidir. RoboRIO, "
-"diğer tüm donanımlara komuta eden ekip tarafından oluşturulan kodu "
-"çalıştıran robot için \"brain-beyin\" görevi görür."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:51
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:53
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:51
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:53
 msgid "CTRE Power Distribution Panel"
 msgstr "CTRE Power Distribution Panel - Güç Dağıtım Paneli"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:57
-msgid ""
-"The :ref:`CTRE Power Distribution Panel <docs/software/can-devices/power-"
-"distribution-module:Power Distribution Module>` (PDP) is designed to "
-"distribute power from a 12VDC battery to various robot components through "
-"auto-resetting circuit breakers and a small number of special function fused"
-" connections. The PDP provides 8 output pairs rated for 40A continuous "
-"current and 8 pairs rated for 30A continuous current. The PDP provides "
-"dedicated 12V connectors for the roboRIO, as well as connectors for the "
-"Voltage Regulator Module and Pneumatics Control Module. It also includes a "
-"CAN interface for logging current, temperature, and battery voltage. For "
-"more detailed information, see the `PDP User Manual "
-"<https://ctre.download/files/user-manual/PDP%20User's%20Guide.pdf>`__."
-msgstr ""
-"The :ref:`CTRE Power Distribution Panel - CTRE Güç Dağıtım Paneli "
-"<docs/software/can-devices/power-distribution-module:Power Distribution "
-"Module>` (PDP) otomatik olarak sıfırlanan devre kesicileri ve az sayıdaki "
-"özel işlevli sigortalı bağlantıları aracılığıyla 12VDC aküden çeşitli robot "
-"parçalarına güç dağıtmak için tasarlanmıştır. PDP, 8 adet 40A sürekli akım "
-"çıkış çifti ile 8 adet 30A sürekli akım çıkış çifti içermektedir. PDP, "
-"roboRIO için 12V özel konnektörlerin yanı sıra Voltaj Regülatör Modülü ve "
-"Pnömatik Kontrol Modülü için de konnektörlere sahiptir. Panel ayrıca akım, "
-"sıcaklık ve pil voltajı bilgilerinin kaydedilebileceği bir CAN arayüzü "
-"içermektedir. Daha detaylı bilgi için bkz. `PDP User Manual "
-"<https://ctre.download/files/user-manual/PDP%20User's%20Guide.pdf>`__."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:60
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:62
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:60
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:62
 msgid "CTRE Power Distribution Panel 2.0"
 msgstr "CTRE Power Distribution Panel 2.0 - CTRE Güç Dağıtım Paneli 2.0"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:66
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:66
 msgid ""
 "The `CTRE Power Distribution Panel 2.0 <https://store.ctr-"
 "electronics.com/products/pdp-2>`__ (PDP 2.0) is designed to distribute power"
@@ -167,12 +123,12 @@ msgstr ""
 "içermekte ve panele ATO devre kesicileri eklenebilmektedir. PDP 2.0 mümkün "
 "olan en yüksek verimi almak için tasarlanmıştır."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:69
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:71
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:71
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:73
 msgid "REV Power Distribution Hub"
 msgstr "REV Power Distribution Hub - REV Güç Dağıtım Merkezi"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:75
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:77
 msgid ""
 "The `REV Power Distribution Hub <https://docs.revrobotics.com/ion-control-"
 "system/pdh/overview>`__ (PDH) is designed to distribute power from a 12VDC "
@@ -192,12 +148,12 @@ msgstr ""
 "aracılığıyla REV Hardware Client - REV Donanım İstemcisine bağlanma "
 "özelliğine sahiptir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:87
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:89
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:91
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:93
 msgid "CTRE Voltage Regulator Module"
 msgstr "CTRE Voltage Düzenleme Modülü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:93
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:97
 msgid ""
 "The CTRE Voltage Regulator Module (VRM) is an independent module that is "
 "powered by 12 volts. The device is wired to a dedicated connector on the "
@@ -213,15 +169,15 @@ msgstr ""
 "sağlamaktır. Daha fazla bilgi için bkz. `VRM Kullanıcı Kılavuzu "
 "<https://ctre.download/files/user-manual/VRM%20User's%20Guide.pdf>`__."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:96
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:100
 msgid "Vivid-Hosting VH-109 Radio"
 msgstr "Vivid-Hosting VH-109 Radyosu"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:98
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:102
 msgid "VH-109 Radio on a white background with nothing plugged in."
 msgstr "Beyaz bir arkaplanda, cihaza hiçbir kablo takılmamış VH-109 Radyosu"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:102
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:106
 msgid ""
 "The `Vivid-Hosting VH-109 radio <https://frc-radio.vivid-hosting.net/>`__ is"
 " designed specifically for FRC.  It uses Wi-Fi 6E to avoid the common "
@@ -238,12 +194,12 @@ msgstr ""
 "zamanda ek ağ anahtarına olan ihtiyacı azaltan 4 adet ethernet girişine "
 "sahiptir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:105
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:107
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:109
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:111
 msgid "120A Circuit Breaker"
 msgstr "120A Devre Kesici - 120A Circuit Breaker"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:111
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:115
 msgid ""
 "The 120A Main Circuit Breaker serves two roles on the robot: the main robot "
 "power switch and a protection device for downstream robot wiring and "
@@ -259,15 +215,15 @@ msgstr ""
 " 18X Serisi Veri Sayfası'na (PN: 185120F) "
 "<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:114
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:118
 msgid "Snap Action Circuit Breakers"
 msgstr "Snap Action Devre Kesiciler"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:116
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:120
 msgid "Snap Action Circuit Breakers to be inserted in the PDP."
 msgstr "PDP'ye eklenecek Snap Action Devre Kesiciler."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:120
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:124
 msgid ""
 "The Snap Action circuit breakers, `MX5 series "
 "<https://www.snapaction.net/assets/img/MX5-Spec-Sheet-Revision-2023.pdf>`__ "
@@ -285,17 +241,17 @@ msgstr ""
 "içindir, geçici tepe değerleri bu derecelendirmeden oldukça yüksek "
 "çıkabilir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:123
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:125
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:127
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:129
 msgid "Rev ATO Circuit Breakers"
 msgstr "REV ATO Devre Kesiciler"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:141
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:143
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:145
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:147
 msgid "Robot Battery"
 msgstr "Robot Aküsü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:147
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:151
 msgid ""
 "The power supply for an FRC robot is a single 12V 18Ah Sealed Lead Acid "
 "(SLA) battery, capable of meeting the high current demands of an FRC robot. "
@@ -307,52 +263,41 @@ msgstr ""
 " bilgi için bkz. :ref:`Robot Battery sayfasına bakınız. "
 "<docs/hardware/hardware-temelleri/robot-battery:Robot Battery Basics>`"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:152
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:156
 msgid "Robot Signal Light"
 msgstr "Robot Sinyal Işığı - Robot Signal Light - RSL"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "Allen-Bradley"
 msgstr "Allen-Bradley"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:158
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:162
 msgid "Orange Robot Signal Light (Allen-Bradley)"
 msgstr ""
 "Turuncu Robot Sinyal Işığı - Orange Robot Signal Light (Allen-Bradley)"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:162
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:166
 msgid "Allen-Bradley 855PB-B12ME522"
 msgstr "Allen-Bradley 855PB-B12ME522"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:0
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:0
 msgid "AndyMark"
 msgstr "AndyMark"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:166
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:170
 msgid "Orange Robot Signal Light (AndyMark)"
 msgstr "Turuncu Robot Sinyal Işığı - Orange Robot Signal Light (AndyMark)"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:170
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:174
 msgid "AndyMark am-3583"
 msgstr "AndyMark am-3583"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:172
-msgid ""
-"The Robot Signal Light (RSL) is required to be either Allen-Bradley "
-"855PB-B12ME522 or AndyMark am-3583.  It is directly controlled by the "
-"roboRIO and will flash when enabled and stay solid while disabled."
-msgstr ""
-"Robot Sinyal Işığının (RSL) ya \"Allen-Bradley 855PB-B12ME522\" ya da "
-"\"AndyMark am-3583\" modellerinden biri olması şarttır. RSL doğrudan roboRIO"
-" tarafından kontrol edilmekte ve etkinleştirildiğinde yanıp sönerken devre "
-"dışı bırakıldığında sabit kalmaktadır."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:175
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:177
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:179
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:181
 msgid "CTRE Pneumatics Control Module"
 msgstr " CTRE Pnömatik Kontrol Modülü - CTRE Pneumatics Control Module"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:181
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:185
 msgid ""
 "The :ref:`CTRE Pneumatics Control Module <docs/software/can-"
 "devices/pneumatics-control-module:Pneumatics Control Module>` (PCM) contains"
@@ -372,12 +317,12 @@ msgstr ""
 "bilgi için bkz. `PCM User Manual <https://ctre.download/files/user-"
 "manual/PCM%20User's%20Guide.pdf>`__."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:184
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:186
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:188
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:190
 msgid "REV Pneumatic Hub"
 msgstr "REV Pneumatic Hub - REV Pnömatik Merkezi"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:190
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:194
 msgid ""
 "The `REV Pneumatic Hub <https://docs.revrobotics.com/ion-control-"
 "system/ph/overview>`__ is a standalone module that is capable of switching "
@@ -396,7 +341,7 @@ msgstr ""
 "aküsü 4,75V kadar düştüğünde Pneumatic Hub 12V solenoidlerin bile etkin "
 "kalmasını sağlayabilmektedir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:192
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:196
 msgid ""
 "Digital and analog pressure sensor ports are built into the device, "
 "increasing the flexibility and feedback functionality of the pneumatic "
@@ -410,11 +355,11 @@ msgstr ""
 "birlikte çalışarak kullanıcıların ek bir robot kontrolörüne ihtiyaç duymadan"
 " pnömatik sistemleri test etmelerine olanak tanımaktadır."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:195
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:199
 msgid "Motor Controllers"
 msgstr "Motor  Kontrolörleri"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:197
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:201
 msgid ""
 "There are a variety of different :ref:`motor controllers "
 "<docs/software/hardware-apis/index:Hardware APIs>` which work with the FRC "
@@ -433,7 +378,7 @@ msgstr ""
 "reporting>`__ göre sıralanmaktadır, hakkında veri bulunmayan cihazların "
 "sıralaması tahminidir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:199
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:203
 msgid ""
 "3rd Party CAN control is not supported from WPILib. See this section on "
 ":ref:`docs/software/can-devices/third-party-devices:Third-Party CAN Devices`"
@@ -443,12 +388,12 @@ msgstr ""
 "bilgi için aşağıdaki bölüme bakınız: ref: `docs/software/can-devices/ üçüncü"
 " taraf cihazlar: Üçüncü Taraf CAN Cihazları`"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:202
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:204
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:206
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:208
 msgid "SPARK MAX Motor Controller"
 msgstr "SPARK MAX Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:208
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:212
 msgid ""
 "The `SPARK MAX Motor Controller "
 "<https://www.revrobotics.com/rev-11-2158/>`__ is an advanced brushed and "
@@ -470,48 +415,29 @@ msgstr ""
 "edilebilmektedir. Daha fazla bilgi için bkz. `SPARK MAX Belgeleri "
 "<https://docs.revrobotics.com/brushless/spark-max/overview>`__."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:211
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:213
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:215
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:217
 msgid "TalonFX Motor Controller"
 msgstr "TalonFX Motor Kontrol Cihazı"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:220
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:222
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:224
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:226
 msgid "Victor SPX"
 msgstr "Victor SPX Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:226
-msgid ""
-"The `Victor SPX Motor Controller <https://store.ctr-electronics.com/victor-"
-"spx/>`__ is a CAN or PWM controlled motor controller from Cross The Road "
-"Electronics/VEX Robotics. The device is connectorized to allow easy "
-"connection to the roboRIO PWM connectors or a CAN bus. The case is sealed to"
-" prevent debris from entering the controller. For more information, see the "
-"`Victor SPX User Guide <https://ctre.download/files/user-"
-"manual/Victor%20SPX%20User's%20Guide.pdf>`__."
-msgstr ""
-"`Victor SPX Motor Kontrolörü <https://store.ctr-electronics.com/victor-"
-"spx/>`__ CAN veya PWM ile kontrol edilen, Cross The Road Electronics/VEX "
-"Robotics tarafından geliştirilmiş bir motor kontrolörüdür. Cihaz, roboRIO "
-"PWM konektörleri veya CAN veri yolu ile kolay bağlantıya izin verecek bir "
-"şekilde bağlanmıştır. Cihazın kasası kotrolöre toz vb. yabancı maddelerin "
-"kaçmasını engelleyecek şekilde tasarlanmıştır. Daha fazla bilgi için bkz. "
-"Victor SPX Kullanıcı Kılavuzu <https://ctre.download/files/user-"
-"manual/Victor%20SPX%20User's%20Guide.pdf>`__."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:229
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:231
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:233
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:235
 msgid "Talon SRX"
 msgstr "Talon SRX"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:238
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:240
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:242
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:244
 msgid "SPARK Motor Controller"
 msgstr "SPARK Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:244
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:255
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:274
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:248
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:259
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:278
 msgid ""
 "While this motor controller is still legal for FRC use, the manufacturer has"
 " discontinued this product."
@@ -519,7 +445,7 @@ msgstr ""
 "Bu motor kontrolörü FRC kullanımı için hala yasal olsa da, üretici bu ürünün"
 " üretimini durdurmuştur."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:246
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:250
 msgid ""
 "The `SPARK Motor Controller "
 "<https://www.revrobotics.com/content/docs/REV-11-1200-UM.pdf>`__ from REV "
@@ -534,22 +460,22 @@ msgstr ""
 "hareketini sınırlandırmak için doğrudan SPARK'ın kendisine "
 "bağlanabilmektedir."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:249
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:251
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:253
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:255
 msgid "Victor SP"
 msgstr "Victor SP Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:260
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:262
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:264
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:266
 msgid "SPARK Flex Motor Controller"
 msgstr "SPARK MAX Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:269
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:271
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:273
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:275
 msgid "Talon Motor Controller"
 msgstr "Talon Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:276
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:280
 msgid ""
 "The `Talon Motor Controller "
 "<https://files.andymark.com/Talon_User_Manual_1_3.pdf>`__ from Cross the "
@@ -561,34 +487,21 @@ msgstr ""
 "Electronics tarafından geliştiriliş pasif soğutmalı, PWM kontrollü, fırçalı "
 "bir DC motor kontrol cihazıdır."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:279
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:281
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:283
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:285
 msgid "Venom Motor Controller"
 msgstr "Venom Motor Kontrolörü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:315
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:317
-msgid "Spike H-Bridge Relay"
-msgstr "Spike H-Bridge Rölesi"
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:321
-msgid ""
-"While this relay is still legal for FRC use, the manufacturer has "
-"discontinued this product."
-msgstr ""
-"Bu röle FRC kullanımı için hala yasal olmakla birlikte, üretici bu ürünün "
-"üretimini durdurmuştur."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:335
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:337
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:329
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:331
 msgid "Servo Power Module"
 msgstr "Servo Güç Modülü"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:344
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:346
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:338
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:340
 msgid "Microsoft Lifecam HD3000"
 msgstr "Microsoft Lifecam HD3000"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:353
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:347
 msgid "Image Credits"
 msgstr "Görsel Alıntılar"

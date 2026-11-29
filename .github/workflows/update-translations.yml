@@ -10,7 +10,7 @@ on:
 jobs:
   update-translations:
     runs-on: ubuntu-latest
-    if: github.repository == 'wpilibsuite/frc-docs-translations'
+    if: github.repository == 'wpilibsuite/wpilib-docs-translations'
     steps:
       - uses: actions/checkout@v6
         with:
@@ -26,7 +26,14 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
-          python-version: '3.11'
+          python-version: '3.14'
+      - name: Setup Python dependencies for scripts
+        run: |
+          pip install requests python-dateutil
+      - name: Install tkinter
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-tk
       - name: Install uv
         uses: astral-sh/setup-uv@v8.1.0
       - name: Update Translations

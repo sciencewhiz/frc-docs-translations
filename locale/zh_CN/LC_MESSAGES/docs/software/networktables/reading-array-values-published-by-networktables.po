@@ -1,74 +1,18 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2023, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-# Translators:
-# 楚涵 张 <zhangchuhan1210@126.com>, 2020
-# KeseterG <zhiwan13579@126.com>, 2021
-# Yitong Zhao <lucius300er@outlook.com>, 2021
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2024\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-10-27 16:04+0000\n"
-"PO-Revision-Date: 2020-04-25 02:04+0000\n"
-"Last-Translator: Yitong Zhao <lucius300er@outlook.com>, 2021\n"
+"POT-Creation-Date: 2026-10-28 16:01+0000\n"
+"PO-Revision-Date: 2026-10-28 16:04+0000\n"
 "Language-Team: Chinese (China) (https://app.transifex.com/wpilib/teams/109324/zh_CN/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh_CN\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:5
-msgid ""
-"Very often the values are for one or more areas of interest such as goals or"
-" game pieces and multiple instances are returned. In the example below, "
-"several x, y, width, height, and areas are returned by the image processor "
-"and the robot program can sort out which of the returned values are "
-"interesting through further processing."
-msgstr ""
-"通常，这些值是针对一个或多个感兴趣区域（例如目标或游戏片段）的，并且会返回多个实例。在下面的示例中，图像处理器返回了多个x，y，宽度，高度和区域，并且机器人程序可以通过进一步的处理来找出返回的值中哪些是有趣的。"
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:17
-msgid ""
-"Both of the following examples are extremely simplified programs that just "
-"illustrate the use of NetworkTables. All the code is in the robotInit() "
-"method so it's only run when the program starts up. In your programs, you "
-"would more likely get the values in code that is evaluating which direction "
-"to aim the robot in a command or a control loop during the autonomous or "
-"teleop periods."
-msgstr ""
-"下面的两个示例都是高度简化的程序，仅说明了网络表的用法。所有代码都在robotInit()方法中，因此仅在程序启动时运行。在您的程序中，这些值的获取大多会在比赛的自动阶段或手动阶段，使机器人瞄向一个方向的指令或控制循环中进行。"
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:78
-msgid ""
-"The steps to getting the values and, in this program, printing them are:"
-msgstr "获取值并在此程序中打印它们的步骤是："
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:80
-msgid ""
-"Declare the table variable that will hold the instance of the subtable that "
-"have the values."
-msgstr "声明表变量，该变量将保存具有值的子表的实例。"
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:81
-msgid ""
-"Initialize the subtable instance so that it can be used later for retrieving"
-" the values."
-msgstr "初始化子表实例，以便以后可用于检索值。"
-
-#: ../../frc-docs/source/docs/software/networktables/reading-array-values-published-by-networktables.rst:90
-msgid ""
-"In this case the program is only looking at the array of areas, but in a "
-"real example all the values would more likely be used. Using the Riolog in "
-"VS Code or the Driver Station log you can see the values as they are "
-"retrieved. This program is using a sample static image so they areas don't "
-"change, but you can imagine with a camera on your robot, the values would be"
-" changing constantly."
-msgstr ""
-"在这种情况下，程序仅查看关于areas数组，但在实际示例中，更可能所有值都会被使用。使用VS Code中的Riolog或Driver "
-"Station日志，您可以看到被检索的值。该程序使用的是示例静态图像，因此区域数值不会改变。但是您可以想象在机器人上安装摄像头后，值会不断变化。"

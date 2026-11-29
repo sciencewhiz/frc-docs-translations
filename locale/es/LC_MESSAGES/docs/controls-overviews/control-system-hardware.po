@@ -1,10 +1,11 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2025, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
 # Ricardo Rentería <richier_99@hotmail.com>, 2020
+# Sofia Fernandez <sofiafdz.val@gmail.com>, 2020
 # Austin Shalit <austinshalit@gmail.com>, 2021
 # Gibrán Verástegui <Gibranbasket1526@gmail.com>, 2021
 # Miguel Angel de León Adame <miguelangeldla14@gmail.com>, 2021
@@ -13,7 +14,6 @@
 # Lian Eng <lianengc@gmail.com>, 2022
 # Román Hernandez sosa, 2023
 # Dylan Gallegos, 2023
-# Sofia Fernandez <sofiafdz.val@gmail.com>, 2024
 # Diego Lozano Rangel, 2024
 # Alexis Moreno, 2024
 # Rodrigo Acosta <raar7366@gmail.com>, 2024
@@ -22,9 +22,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2025\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-16 04:08+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
 "PO-Revision-Date: 2020-12-11 04:16+0000\n"
 "Last-Translator: Alan Chavez, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -34,11 +34,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:4
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:4
 msgid "Hardware Component Overview"
 msgstr "Descripción general de los componentes de Hardware"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:6
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:6
 msgid ""
 "The goal of this document is to provide a brief overview of the hardware "
 "components that make up the FRC\\ |reg| Control System. Each component will "
@@ -50,33 +50,16 @@ msgstr ""
 "Cada componente contendrá una breve descripción de la función del componente"
 " y un enlace a más documentación."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:11
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:11
 msgid "Overview of Control System"
 msgstr "Descripción general del Sistema de Control"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:42
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:44
-msgid "NI roboRIO"
-msgstr "NI roboRIO"
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:48
-msgid ""
-"The :ref:`NI-roboRIO <docs/software/roborio-info/roborio-"
-"introduction:roboRIO Introduction>` is the main robot controller used for "
-"FRC. The roboRIO serves as the \"brain\" for the robot running team-"
-"generated code that commands all of the other hardware."
-msgstr ""
-"El :ref``NI-roboRIO <docs/software/roborio-info/roborio-introduction:roboRIO"
-" Introduction>` es el controlador de robot principal utilizado para FRC. El "
-"roboRIO sirve como el \"cerebro\" del robot que ejecuta un código generado "
-"por el equipo que controla todo el resto del hardware."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:105
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:107
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:109
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:111
 msgid "120A Circuit Breaker"
 msgstr "Interruptor de circuito 120A"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:111
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:115
 msgid ""
 "The 120A Main Circuit Breaker serves two roles on the robot: the main robot "
 "power switch and a protection device for downstream robot wiring and "
@@ -94,20 +77,20 @@ msgstr ""
 " "
 "<https://www.mouser.com/datasheet/2/87/BUS_Tns_DS_18X_CIRCUITBREAKER-515519.pdf>`__"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:114
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:118
 msgid "Snap Action Circuit Breakers"
 msgstr "Interruptores de circuito de acción inmediata"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:116
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:120
 msgid "Snap Action Circuit Breakers to be inserted in the PDP."
 msgstr "Disyuntores de acción rápida para insertar en el PDP."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:141
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:143
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:145
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:147
 msgid "Robot Battery"
 msgstr "Batería del robot"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:147
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:151
 msgid ""
 "The power supply for an FRC robot is a single 12V 18Ah Sealed Lead Acid "
 "(SLA) battery, capable of meeting the high current demands of an FRC robot. "
@@ -120,15 +103,15 @@ msgstr ""
 ":ref:`Batería del robot. <docs/hardware/hardware-basics/robot-"
 "battery:Conceptos básicos de la batería del robot>`"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:152
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:156
 msgid "Robot Signal Light"
 msgstr "Luz de Señal del Robot "
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:195
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:199
 msgid "Motor Controllers"
 msgstr "Controladores de motor"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:199
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:203
 msgid ""
 "3rd Party CAN control is not supported from WPILib. See this section on "
 ":ref:`docs/software/can-devices/third-party-devices:Third-Party CAN Devices`"
@@ -138,34 +121,34 @@ msgstr ""
 "sección en :ref:`docs/software/can-devices/third-party-devices:Third-Party "
 "CAN Devices`  para obtener más información."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:202
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:204
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:206
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:208
 msgid "SPARK MAX Motor Controller"
 msgstr "Controlador de motor SPARK MAX"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:211
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:213
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:215
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:217
 msgid "TalonFX Motor Controller"
 msgstr "Controlador de motor TalonFX"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:220
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:222
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:224
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:226
 msgid "Victor SPX"
 msgstr "Víctor SPX"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:229
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:231
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:233
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:235
 msgid "Talon SRX"
 msgstr "Talon SRX"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:238
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:240
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:242
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:244
 msgid "SPARK Motor Controller"
 msgstr "Controlador de motor SPARK"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:244
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:255
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:274
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:248
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:259
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:278
 msgid ""
 "While this motor controller is still legal for FRC use, the manufacturer has"
 " discontinued this product."
@@ -173,44 +156,31 @@ msgstr ""
 "Aunque este controlador de motor es aún legal para el uso en FRC, el "
 "fabricante ha descontinuado el producto."
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:249
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:251
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:253
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:255
 msgid "Victor SP"
 msgstr "Víctor SP"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:269
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:271
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:273
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:275
 msgid "Talon Motor Controller"
 msgstr "Controlador de motor Talon"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:279
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:281
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:283
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:285
 msgid "Venom Motor Controller"
 msgstr "Controlador de motor de veneno"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:315
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:317
-msgid "Spike H-Bridge Relay"
-msgstr "Spike H-Bridge Relay"
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:321
-msgid ""
-"While this relay is still legal for FRC use, the manufacturer has "
-"discontinued this product."
-msgstr ""
-"Aunque este relé es aún legal para el uso en FRC, el fabricante ha "
-"descontinuado el producto."
-
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:335
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:337
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:329
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:331
 msgid "Servo Power Module"
 msgstr "Servo Power Module"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:344
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:346
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:338
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:340
 msgid "Microsoft Lifecam HD3000"
 msgstr "Microsoft Lifecam HD3000"
 
-#: ../../frc-docs/source/docs/controls-overviews/control-system-hardware.rst:353
+#: ../../wpilib-docs/source/docs/controls-overviews/control-system-hardware.rst:347
 msgid "Image Credits"
 msgstr "Créditos de imagen"

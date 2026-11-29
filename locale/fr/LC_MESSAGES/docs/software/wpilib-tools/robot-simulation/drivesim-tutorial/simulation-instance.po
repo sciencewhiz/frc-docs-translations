@@ -1,6 +1,6 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) 2023, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
@@ -10,9 +10,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2024\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-12-28 16:04+0000\n"
+"POT-Creation-Date: 2026-11-28 15:50+0000\n"
 "PO-Revision-Date: 2021-06-22 22:10+0000\n"
 "Last-Translator: Regis Bekale <rbekale@robotiquefirstquebec.org>, 2021\n"
 "Language-Team: French (Canada) (https://app.transifex.com/wpilib/teams/109324/fr_CA/)\n"
@@ -22,11 +22,11 @@ msgstr ""
 "Language: fr_CA\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:2
 msgid "Step 1: Creating Simulated Instances of Hardware"
 msgstr "Étape 1: Création d'instances simulées du matériel (Hardware)"
 
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:3
 msgid ""
 "The WPILib simulation framework contains several ``XXXSim`` classes, where "
 "``XXX`` represents physical hardware such as encoders or gyroscopes. These "
@@ -46,11 +46,11 @@ msgstr ""
 "classes de matériel de simulation et la simulation des périphériques des "
 "fournisseur."
 
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:8
 msgid "Simulating Encoders"
 msgstr "Simulation d'encodeurs"
 
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:9
 msgid ""
 "The ``EncoderSim`` class allows users to set encoder positions and "
 "velocities on a given ``Encoder`` object. When running on real hardware, the"
@@ -69,7 +69,7 @@ msgstr ""
 " ``EncoderSim`` peut accepter ces lectures simulées à partir d'un modèle de "
 "votre transmission."
 
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
+#: ../../wpilib-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:11
 msgid ""
 "It is not possible to simulate encoders that are directly connected to CAN "
 "motor controllers using WPILib classes. For more information about your "
@@ -79,18 +79,3 @@ msgstr ""
 "contrôleurs de moteur CAN à l'aide des classes WPILib. Pour plus "
 "d'informations sur votre contrôleur de moteur spécifique, veuillez lire la "
 "documentation de votre fournisseur."
-
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:46
-msgid "Simulating Gyroscopes"
-msgstr "Simulation de gyroscopes"
-
-#: ../../frc-docs/source/docs/software/wpilib-tools/robot-simulation/drivesim-tutorial/simulation-instance.rst:47
-msgid ""
-"Similar to the ``EncoderSim`` class, simulated gyroscope classes also exist "
-"for commonly used WPILib gyros -- ``AnalogGyroSim`` and "
-"``ADXRS450_GyroSim``. These are also constructed in the same manner."
-msgstr ""
-"Semblable à la classe ``EncoderSim``, des classes de gyroscopes simulés "
-"existent également pour les gyroscopes WPILib couramment utilisés - "
-"``AnalogGyroSim`` et ``ADXRS450_GyroSim``. Ceux-ci sont également construits"
-" de la même manière."

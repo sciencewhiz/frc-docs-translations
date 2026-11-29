@@ -1,10 +1,10 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) 2026, FIRST and other WPILib Contributors. This work is licensed under a Creative Commons Attribution 4.0 International License
-# This file is distributed under the same license as the FIRST Robotics Competition package.
+# This file is distributed under the same license as the WPILib Documentation package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Diana Ramos <dianaracasas@gmail.com>, 2024
+# Diana Ramos <dianaracasas@gmail.com>, 2020
 # Fernando Soltero <fersg806@gmail.com>, 2025
 # Pierre Cote <persini24@outlook.com>, 2025
 # Sofia Fernandez <sofiafdz.val@gmail.com>, 2025
@@ -13,9 +13,9 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: FIRST Robotics Competition 2026\n"
+"Project-Id-Version: WPILib Documentation 2027\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-01-11 04:22+0000\n"
+"POT-Creation-Date: 2026-11-28 15:35+0000\n"
 "PO-Revision-Date: 2020-08-20 04:15+0000\n"
 "Last-Translator: Román Hernandez sosa, 2025\n"
 "Language-Team: Spanish (Mexico) (https://app.transifex.com/wpilib/teams/109324/es_MX/)\n"
@@ -25,11 +25,11 @@ msgstr ""
 "Language: es_MX\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:2
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:2
 msgid "3rd Party Libraries"
 msgstr "Bibliotecas de 3ros"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:4
 msgid ""
 "Teams that are using non-:term:`PWM` motor controllers or advanced sensors "
 "will most likely need to install external vendor dependencies."
@@ -38,7 +38,7 @@ msgstr ""
 " sensores avanzados probablemente necesitaran instalar dependencias externas"
 " de proveedores."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:9
 msgid ""
 "A vendor dependency is a way for vendors to add their :term:`software "
 "library` to robot projects. This library can interface with motor "
@@ -51,16 +51,16 @@ msgstr ""
 "dispositivos mediante el CAN y tener acceso a más complejas y detalladas "
 "características que un controlador PWM tradicional."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Java/C++"
 msgstr "Java/C++"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:28
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:108
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:28
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:108
 msgid "**VS Code**"
 msgstr "**VS Code**"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:30
 msgid ""
 "The activity bar of VS Code showing the WPILib icon that opens the "
 "Dependency Manager."
@@ -68,7 +68,7 @@ msgstr ""
 "La barra de actividad en VS Code mostrando el icono de WPILib que abre el "
 "administrador de dependencias."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:33
 msgid ""
 "All vendordep operations can be controlled by the Dependency Manager.  Click"
 " the WPILib logo in the activity bar as shown above to access the interface."
@@ -77,7 +77,7 @@ msgstr ""
 "administrador de dependencias. Haga clic en el icono de WPILib en la barra "
 "de actividad como se muestra arriba para acceder a la interfaz."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:35
 msgid ""
 "The interface of the Dependency Manager with the installed vendordeps at the"
 " top and a list of available vendordeps below it."
@@ -86,7 +86,7 @@ msgstr ""
 "proveedores arriba y una lista de las dependencias de proveedores "
 "disponibles abajo de esta."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:38
 msgid ""
 "Select the desired libraries to add to the project by clicking the "
 ":guilabel:`Install` button next to each. The JSON file will be copied to the"
@@ -98,7 +98,7 @@ msgstr ""
 "``vendordeps``  en el proyecto, agregando las librerías como dependencias al"
 " proyecto."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:40
 msgid ""
 "When an update is available for an installed vendordep you will see the "
 ":guilabel:`To Latest` button become available.  To update you can either "
@@ -110,7 +110,7 @@ msgstr ""
 "actualizar usted puede presionar ese botón o :guilabel:`Update All`  para "
 "mover todas las dependencias de proveedor a su ultima versión."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:42
 msgid ""
 "The button with the trash icon will uninstall the vendordep.  The dropdown "
 "shows what version is currently installed but you can change that to a "
@@ -122,7 +122,7 @@ msgstr ""
 "cambiar esa a otra versión a :guilabel:`update` o :guilabel:`downgrade` a la"
 " versión especifica."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:44
 msgid ""
 "The Dependency Manager will automatically build your program when it loses "
 "focus.  This allows you to use the changed dependencies."
@@ -130,64 +130,64 @@ msgstr ""
 "El administrador de dependencias automáticamente construirá su programa "
 "cuando pierde el enfoque. Esto te permito usar las dependencias modificadas."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:51
 msgid ":doc:`/docs/software/python/pyproject_toml`"
 msgstr ":doc:`/docs/software/python/pyproject_toml`"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:53
 msgid "Optional WPILib components:"
 msgstr "Componentes opcionales de WPILib:"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:56
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
 msgid "requires"
 msgstr "requiere"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "Apriltag"
 msgstr "Apriltag"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "apriltag"
 msgstr "apriltag"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:58
 msgid "robotpy-apriltag"
 msgstr "robotpy-apriltag"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
 msgid "commands2"
 msgstr "commands2"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:60
 msgid "robotpy-commands-v2"
 msgstr "robotpy-commands-v2"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:62
 msgid "robotpy-cscore"
 msgstr "robotpy-cscore"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
 msgid "romi"
 msgstr "romi"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:64
 msgid "robotpy-romi"
 msgstr "robotpy-romi"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "XRP"
 msgstr "XRP"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "xrp"
 msgstr "xrp"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:66
 msgid "robotpy-xrp"
 msgstr "robotpy-xrp"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:71
 msgid ""
 "Optional vendor-specific components (not all are available at the beginning "
 "of the season):"
@@ -195,94 +195,94 @@ msgstr ""
 "Componente opcional de proveedor especifico (no todos están disponibles al "
 "inicio de la temporada):"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:74
 msgid "Origin"
 msgstr "Origen"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
 msgid "ChoreoLib"
 msgstr "ChoreoLib"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "Vendor"
 msgstr "Proveedor"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:76
 msgid "sleipnirgroup-choreolib"
 msgstr "sleipnirgroup-choreolib"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
 msgid "CTRE Phoenix 6"
 msgstr "CTRE Phoenix 6"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:78
 msgid "phoenix6"
 msgstr "phoenix6"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
 msgid "CTRE Phoenix 5"
 msgstr "CTRE Phoenix 5"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "Community"
 msgstr "Comunidad"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:80
 msgid "robotpy-ctre"
 msgstr "robotpy-ctre"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
 msgid "PathPlannerLib"
 msgstr "PathPlannerLib"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:82
 msgid "robotpy-pathplannerlib"
 msgstr "robotpy-pathplannerlib"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "PhotonVision"
 msgstr "PhotonVision"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:84
 msgid "photonlibpy"
 msgstr "photonlibpy"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:86
 msgid "robotpy-playingwithfusion"
 msgstr "robotpy-playingwithfusion"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
 msgid "REVLib"
 msgstr "REVLib"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:88
 msgid "robotpy-rev"
 msgstr "robotpy-rev"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:90
 msgid "robotpy-navx"
 msgstr "robotpy-navx"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "URCL"
 msgstr "URCL"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:92
 msgid "robotpy-urcl"
 msgstr "robotpy-urcl"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:0
 msgid "Java/C++ (Legacy)"
 msgstr "Java/C++ (Legacy)"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:113
 msgid ""
 "To add a vendor library that has been installed by an offline installer, "
 "press :kbd:`Ctrl+Shift+P` and type WPILib or click on the WPILib icon in the"
@@ -297,7 +297,7 @@ msgstr ""
 " después selecciónelo en el menú. Seleccione la opción de :guilabel:`Install"
 " new libraries (offline)`."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:118
 msgid ""
 "Select the desired libraries to add to the project by checking the box next "
 "to each, then click :guilabel:`OK`. The JSON file will be copied to the "
@@ -309,15 +309,15 @@ msgstr ""
 ":guilabel:`OK`. El archivo JSON se copiará en la carpeta ``vendordeps`` del "
 "proyecto, agregando la biblioteca como una dependencia al proyecto."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:122
 msgid "**Checking for Updates (Offline)**"
 msgstr "**Checar para actualizaciones (Offline)**"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:126
 msgid "**Checking for Updates (Online)**"
 msgstr "**Checar para actualizaciones (Online)**"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:128
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:128
 msgid ""
 "Part of the JSON file that vendors may optionally populate is an online "
 "update location. If a library has an appropriate location specified, running"
@@ -330,11 +330,11 @@ msgstr ""
 "comprobará si hay una versión más nueva de la biblioteca disponible desde la"
 " ubicación remota."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:130
 msgid "**Removing a Library Dependency**"
 msgstr "**Remover una dependencia de librería**"
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:132
 msgid ""
 "To remove a library dependency from a project, select :guilabel:`Manage "
 "Current Libraries` from the :guilabel:`Manage Vendor Libraries` menu, check "
@@ -347,7 +347,7 @@ msgstr ""
 "clic en :guilabel:`OK`. Estas bibliotecas serán eliminadas como dependencias"
 " del proyecto."
 
-#: ../../frc-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
+#: ../../wpilib-docs/source/docs/software/vscode-overview/3rd-party-libraries.rst:136
 msgid ""
 "Adding a vendor library dependency from the vendor URL can also be done "
 "through the command-line via a gradle task. Open a command-line instance at "
